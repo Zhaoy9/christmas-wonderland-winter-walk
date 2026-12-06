@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0b1827">
+<title>Christmas Wonderland · 冬夜奇境</title>
+<link rel="stylesheet" href="./css/wonderland.css">
+<script id="model-library" type="application/json">
+{
+  "Festival_Gifts": "./assets/models/Festival_Gifts.glb",
+  "Pine_Festival_LOD": "./assets/models/Pine_Festival_LOD.glb",
+  "Cabin_A": "./assets/models/Cabin_A.glb",
+  "Bakery_B": "./assets/models/Bakery_B.glb",
+  "Lodge_C": "./assets/models/Lodge_C.glb",
+  "Pine_Snow": "./assets/models/Pine_Snow.glb",
+  "Pine_Snow_Distant": "./assets/models/Pine_Snow_Distant.glb",
+  "Pine_Christmas_Optimized": "./assets/models/Pine_Christmas_Optimized.glb",
+  "Sleigh": "./assets/models/Sleigh.glb",
+  "Reindeer": "./assets/models/Reindeer.glb",
+  "Santa": "./assets/models/Santa.glb",
+  "Winter_Boy_FirstPerson": "./assets/models/Winter_Boy_FirstPerson.glb",
+  "Ice_Tile": "./assets/models/Ice_Tile.glb"
+}
+</script>
+<link rel="stylesheet" href="./css/play.css">
+
+</head>
+<body>
+<main id="stage" aria-label="冬夜奇境 3D 游戏"></main>
+<div class="vignette" aria-hidden="true"></div>
+<div class="top">
+  <div class="identity"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M5 11l30 18M5 29l30-18M15 7l5 5 5-5M15 33l5-5 5 5M6 17l7-2-2-7M34 23l-7 2 2 7M6 23l7 2-2 7M34 17l-7-2 2-7"/></svg><div><strong>Christmas Wonderland</strong><small id="terrain">落雪步道</small></div></div>
+  <button id="audio" class="sound" type="button" aria-label="背景音乐及音效" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM15 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></svg></button>
+</div>
+<div class="crosshair" aria-hidden="true"></div>
+<div id="charge" role="status" hidden><span id="action-label"></span><div class="bar"><i id="fill"></i></div></div>
+<div class="desktop-help">
+  <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动</span><span><kbd>Shift</kbd> 冲刺</span><span><kbd>空格</kbd> 跳跃</span><span><kbd>J</kbd> 按住团雪 · 松开投掷</span>
+</div>
+<output id="fps"></output>
+<div id="look" aria-label="滑动调整视角"></div>
+<div id="joystick" aria-label="移动摇杆"><span>冲刺区</span><i></i></div>
+<button id="jump" type="button">跳跃</button>
+<button id="snow-button" type="button" aria-label="按住揉制雪球，松开投掷"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5v34M7.3 13.5l29.4 17M7.3 30.5l29.4-17M17 9l5 5 5-5M17 35l5-5 5 5M8 20l7-2-2-7M36 24l-7 2 2 7M8 24l7 2-2 7M36 20l-7-2 2-7"/></svg><span>雪球</span></button>
+<section id="welcome" aria-label="进入游戏">
+  <div class="intro">
+    <p class="location"><i></i> 北境冰湖</p>
+    <h1>冬夜奇境</h1>
+    <p class="en">CHRISTMAS WONDERLAND</p>
+    <p class="copy">沿冰湖寻找灯火。攒一捧雪，试着把它投向夜空。</p>
+    <button id="enter" type="button">进入冰雪世界 <span aria-hidden="true">❄</span></button>
+    <p class="instructions desk">WASD 移动 · 鼠标转向 · 空格跳跃 · 按住 J 揉雪 · Esc 暂停</p>
+    <p class="instructions handheld">左侧摇杆移动 · 滑动右侧转向 · 点按跳跃 · 按住雪球按钮</p>
+    <p id="error" role="alert"></p>
+  </div>
+</section>
+<script src="./js/wonderland.js" defer></script>
+</body>
+</html>
